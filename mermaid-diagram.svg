@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 982.6489999999998 1915.2179999999998" width="982.6489999999998" height="1915.2179999999998" style="--bg:#18181B;--fg:#F4F4F5;--line:#71717A;--muted:#A1A1AA;--surface:#27272A;--border:#3F3F46;background:var(--bg)">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap');
+  text { font-family: 'Inter', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<polyline class="edge" data-from="S" data-to="RE" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="663.5448749999998,76.9 663.5448749999998,124.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="RE" data-to="CI" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="663.5448749999998,178.70000000000002 663.5448749999998,226.70000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="CI" data-to="EX" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="booking_request / follow_up" points="568.7686249999999,280.5 568.7686249999999,292.5 315.83591666666655,292.5 315.83591666666655,372.80000000000007" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="CI" data-to="GE" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="general_enquiry" points="663.5448749999998,280.5 663.5448749999998,958.582 701.4849999999999,958.582 701.4849999999999,1038.882" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="CI" data-to="OT" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="other" points="758.3211249999998,280.5 758.3211249999998,1026.882 827.5669999999998,1026.882 827.5669999999998,1181.5819999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="EX" data-to="MC" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="315.83591666666655,426.6 315.83591666666655,474.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="MC" data-to="CL" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Yes" points="282.9847499999999,638.8558333333333 282.9847499999999,987.4819999999999 136.55700000000002,987.4819999999999 136.55700000000002,1067.782" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="MC" data-to="HC" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="No" points="348.68708333333325,638.8558333333333 348.68708333333325,707.707 417.7581666666666,707.707 417.75816666666657,788.007" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="HC" data-to="AV" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="417.75816666666657,841.8069999999999 417.75816666666657,889.807" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="AV" data-to="PR" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Yes" points="391.3289999999999,1021.9528333333332 391.3289999999999,1072.382 283.3039166666666,1072.382 283.30391666666657,1146.682" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="AV" data-to="AL" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Partial / None" points="444.18733333333324,1021.9528333333333 444.18733333333324,1060.382 552.2124166666665,1060.382 552.2124166666665,1146.682" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="CL" data-to="AP" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="136.557,1104.682 136.557,1230.482 552.2124166666665,1230.482 552.2124166666665,1242.482" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="PR" data-to="AP" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="283.30391666666657,1200.482 283.30391666666657,1230.482 552.2124166666665,1230.482 552.2124166666665,1242.482" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="AL" data-to="AP" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="552.2124166666665,1200.482 552.2124166666665,1230.482 552.2124166666665,1230.482 552.2124166666665,1242.482" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="GE" data-to="AP" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="701.4849999999999,1092.682 701.4849999999999,1230.482 552.2124166666665,1230.482 552.2124166666665,1242.482" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="OT" data-to="AP" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="827.5669999999999,1218.482 827.5669999999999,1230.482 552.2124166666665,1230.482 552.2124166666665,1242.482" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="AP" data-to="WAIT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="552.2124166666666,1296.282 552.2124166666665,1344.282" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="WAIT" data-to="DEC" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="552.2124166666665,1398.0819999999999 552.2124166666666,1446.0819999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="DEC" data-to="EXEC" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="APPROVE" points="523.1897499999999,1591.195333333333 523.1897499999999,1680.2179999999998 346.69591666666656,1680.2179999999998 346.6959166666666,1748.5179999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="DEC" data-to="REJ" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="REJECT" points="581.2350833333333,1591.195333333333 581.2350833333333,1656.2179999999998 624.4964166666666,1656.2179999999998 624.4964166666665,1748.5179999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="EXEC" data-to="E" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="346.6959166666666,1802.3179999999998 346.6959166666666,1820.3179999999998 552.2124166666666,1820.3179999999998 552.2124166666666,1838.3179999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="REJ" data-to="E" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="624.4964166666665,1802.3179999999998 624.4964166666665,1820.3179999999998 552.2124166666666,1820.3179999999998 552.2124166666666,1838.3179999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="edge-label" data-from="CI" data-to="EX" data-label="booking_request / follow_up">
+  <rect x="241.3359166666666" y="299.5" width="148.924" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="315.7979166666666" y="314.65" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">booking_request / follow_up</text>
+</g>
+<g class="edge-label" data-from="CI" data-to="GE" data-label="general_enquiry">
+  <rect x="652.4849999999999" y="965.582" width="97.24600000000001" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="701.108" y="980.732" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">general_enquiry</text>
+</g>
+<g class="edge-label" data-from="CI" data-to="OT" data-label="other">
+  <rect x="806.0669999999998" y="1108.282" width="42.598" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="827.3659999999998" y="1123.432" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">other</text>
+</g>
+<g class="edge-label" data-from="MC" data-to="CL" data-label="Yes">
+  <rect x="118.05700000000002" y="994.4819999999999" width="36.658" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="136.38600000000002" y="1009.6319999999998" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Yes</text>
+</g>
+<g class="edge-label" data-from="MC" data-to="HC" data-label="No">
+  <rect x="402.2581666666666" y="714.707" width="30.718000000000004" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="417.6171666666666" y="729.857" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">No</text>
+</g>
+<g class="edge-label" data-from="AV" data-to="PR" data-label="Yes">
+  <rect x="264.8039166666666" y="1079.382" width="36.658" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="283.13291666666663" y="1094.5320000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Yes</text>
+</g>
+<g class="edge-label" data-from="AV" data-to="AL" data-label="Partial / None">
+  <rect x="511.7124166666665" y="1067.382" width="80.02000000000001" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="551.7224166666665" y="1082.5320000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Partial / None</text>
+</g>
+<g class="edge-label" data-from="DEC" data-to="EXEC" data-label="APPROVE">
+  <rect x="312.69591666666656" y="1687.2179999999998" width="67.546" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="346.4689166666666" y="1702.368" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">APPROVE</text>
+</g>
+<g class="edge-label" data-from="DEC" data-to="REJ" data-label="REJECT">
+  <rect x="593.9964166666664" y="1663.2179999999998" width="60.418000000000006" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="624.2054166666665" y="1678.368" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">REJECT</text>
+</g>
+<g class="node" data-id="S" data-label="START" data-shape="stadium">
+  <rect x="620.3398749999999" y="40" width="86.41" height="36.900000000000006" rx="18.450000000000003" ry="18.450000000000003" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="663.5448749999999" y="58.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">START</text>
+</g>
+<g class="node" data-id="RE" data-label="receiveEmail
+Log arrival &amp; load thread context" data-shape="rectangle">
+  <rect x="548.0923749999998" y="124.9" width="230.90499999999997" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="663.5448749999998" y="151.8" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="663.5448749999998" dy="-3.9000000000000012">receiveEmail</tspan><tspan x="663.5448749999998" dy="16.900000000000002">Log arrival &amp; load thread context</tspan></text>
+</g>
+<g class="node" data-id="CI" data-label="classifyIntent
+Zod: booking_request | general_enquiry | follow_up | other" data-shape="rectangle">
+  <rect x="473.9923749999999" y="226.70000000000002" width="379.10499999999985" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="663.5448749999998" y="253.60000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="663.5448749999998" dy="-3.9000000000000012">classifyIntent</tspan><tspan x="663.5448749999998" dy="16.900000000000002">Zod: booking_request | general_enquiry | follow_up | other</tspan></text>
+</g>
+<g class="node" data-id="EX" data-label="extractBookingDetails
+Dates, room category, room count, guests, missing fields" data-shape="rectangle">
+  <rect x="133.69341666666662" y="372.80000000000007" width="364.28499999999985" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="315.83591666666655" y="399.70000000000005" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="315.83591666666655" dy="-3.9000000000000012">extractBookingDetails</tspan><tspan x="315.83591666666655" dy="16.900000000000002">Dates, room category, room count, guests, missing fields</tspan></text>
+</g>
+<g class="node" data-id="GE" data-label="fetchHotelContext &amp;
+generateEnquiryDraft" data-shape="rectangle">
+  <rect x="616.0429999999999" y="1038.882" width="170.88399999999996" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="701.4849999999999" y="1065.7820000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="701.4849999999999" dy="-3.9000000000000012">fetchHotelContext &amp;</tspan><tspan x="701.4849999999999" dy="16.900000000000002">generateEnquiryDraft</tspan></text>
+</g>
+<g class="node" data-id="OT" data-label="generateAcknowledgementDraft" data-shape="rectangle">
+  <rect x="712.4849999999999" y="1181.5819999999999" width="230.16399999999993" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="827.5669999999999" y="1200.032" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">generateAcknowledgementDraft</text>
+</g>
+<g class="node" data-id="MC" data-label="Missing required info?" data-shape="diamond">
+  <polygon points="315.83591666666655,474.6 414.38941666666653,573.1535 315.83591666666655,671.707 217.28241666666656,573.1535" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="315.83591666666655" y="573.1535" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Missing required info?</text>
+</g>
+<g class="node" data-id="CL" data-label="generateClarificationDraft" data-shape="rectangle">
+  <rect x="40" y="1067.782" width="193.11399999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="136.557" y="1086.232" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">generateClarificationDraft</text>
+</g>
+<g class="node" data-id="HC" data-label="fetchHotelContext &amp;
+checkAvailability (Core API)" data-shape="rectangle">
+  <rect x="315.2731666666666" y="788.007" width="204.96999999999997" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="417.7581666666666" y="814.9069999999999" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="417.7581666666666" dy="-3.9000000000000012">fetchHotelContext &amp;</tspan><tspan x="417.7581666666666" dy="16.900000000000002">checkAvailability (Core API)</tspan></text>
+</g>
+<g class="node" data-id="AV" data-label="Fully available?" data-shape="diamond">
+  <polygon points="417.7581666666666,889.8069999999999 497.04566666666665,969.0944999999999 417.7581666666666,1048.3819999999998 338.4706666666666,969.0944999999999" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="417.7581666666666" y="969.0944999999999" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Fully available?</text>
+</g>
+<g class="node" data-id="PR" data-label="calculatePricing (Core API) &amp;
+generateProposalDraft" data-shape="rectangle">
+  <rect x="178.2254166666666" y="1146.682" width="210.15699999999995" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="283.30391666666657" y="1173.582" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="283.30391666666657" dy="-3.9000000000000012">calculatePricing (Core API) &amp;</tspan><tspan x="283.30391666666657" dy="16.900000000000002">generateProposalDraft</tspan></text>
+</g>
+<g class="node" data-id="AL" data-label="suggestAlternatives (Core API) &amp;
+generateAlternativeOrUnavailableDraft" data-shape="rectangle">
+  <rect x="416.3824166666666" y="1146.682" width="271.65999999999997" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="552.2124166666665" y="1173.582" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="552.2124166666665" dy="-3.9000000000000012">suggestAlternatives (Core API) &amp;</tspan><tspan x="552.2124166666665" dy="16.900000000000002">generateAlternativeOrUnavailableDraft</tspan></text>
+</g>
+<g class="node" data-id="AP" data-label="createApprovalItem (Core API)
+Persist checkpoint &amp; await human" data-shape="rectangle">
+  <rect x="434.90741666666656" y="1242.482" width="234.60999999999999" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="552.2124166666665" y="1269.382" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="552.2124166666665" dy="-3.9000000000000012">createApprovalItem (Core API)</tspan><tspan x="552.2124166666665" dy="16.900000000000002">Persist checkpoint &amp; await human</tspan></text>
+</g>
+<g class="node" data-id="WAIT" data-label="WAIT FOR MANAGER
+(Persistent MongoDB Checkpoint)" data-shape="rectangle">
+  <rect x="432.3139166666666" y="1344.282" width="239.79699999999994" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="552.2124166666666" y="1371.182" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="552.2124166666666" dy="-3.9000000000000012">WAIT FOR MANAGER</tspan><tspan x="552.2124166666666" dy="16.900000000000002">(Persistent MongoDB Checkpoint)</tspan></text>
+</g>
+<g class="node" data-id="DEC" data-label="Manager Decision" data-shape="diamond">
+  <polygon points="552.2124166666666,1446.0819999999999 639.2804166666666,1533.1499999999999 552.2124166666666,1620.2179999999998 465.14441666666664,1533.1499999999999" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="552.2124166666666" y="1533.1499999999999" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Manager Decision</text>
+</g>
+<g class="node" data-id="EXEC" data-label="Core Service executes:
+Atomic recheck → Reserve → Send Email" data-shape="rectangle">
+  <rect x="210.12491666666665" y="1748.5179999999998" width="273.14199999999994" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="346.6959166666666" y="1775.418" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="346.6959166666666" dy="-3.9000000000000012">Core Service executes:</tspan><tspan x="346.6959166666666" dy="16.900000000000002">Atomic recheck → Reserve → Send Email</tspan></text>
+</g>
+<g class="node" data-id="REJ" data-label="Core Service records rejection
+No email sent" data-shape="rectangle">
+  <rect x="511.26691666666653" y="1748.5179999999998" width="226.45899999999997" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="624.4964166666665" y="1775.418" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="624.4964166666665" dy="-3.9000000000000012">Core Service records rejection</tspan><tspan x="624.4964166666665" dy="16.900000000000002">No email sent</tspan></text>
+</g>
+<g class="node" data-id="E" data-label="END" data-shape="stadium">
+  <rect x="517.8994166666666" y="1838.3179999999998" width="68.62599999999999" height="36.900000000000006" rx="18.450000000000003" ry="18.450000000000003" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="552.2124166666666" y="1856.7679999999998" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">END</text>
+</g>
+</svg>
